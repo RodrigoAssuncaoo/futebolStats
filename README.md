@@ -1,5 +1,7 @@
 # FutebolStats 22/23 — Sistema de Gestão de Base de Dados & Painel Admin
 
+FutebolStats — Projeto de BD II e Programação para a Web em PHP e MySQL com dados das 5 principais ligas europeias (2022-2023, Kaggle). Ferramenta de scouting com pesquisa filtrada (liga, posição, idade, nacionalidade, minutos), rankings, comparação de jogadores e painel admin CRUD, alojada na Hostinger do professor Antonio Roberto.
+
 Aplicação web em **PHP puro** e **MySQL/MariaDB (PDO)** desenvolvida no âmbito das unidades curriculares de **Bases de Dados** e **Programação para a Web**, integrando o dataset *2022–2023 Football Player Stats* (5 principais ligas europeias) com consulta pública, autenticação segura e um painel de administração com **CRUD completo** sobre todas as tabelas.
 
 ---
