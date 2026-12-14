@@ -25,9 +25,9 @@ function render_public_header(string $title, string $activeNav = ''): void
             <span><?= e($appName) ?></span>
         </a>
         <nav class="site-nav">
-            <a href="<?= e(url('index.php')) ?>" class="<?= $activeNav === 'home' ? 'active' : '' ?>">Explorar BD</a>
-            <a href="<?= e(url('rankings.php')) ?>" class="<?= $activeNav === 'rankings' ? 'active' : '' ?>">Rankings</a>
-            <a href="<?= e(url('comparar.php')) ?>" class="<?= $activeNav === 'comparar' ? 'active' : '' ?>">Comparar</a>
+            <a href="<?= e(url('index.php')) ?>" class="nav-link <?= $activeNav === 'home' ? 'active' : '' ?>">Explorar BD</a>
+            <a href="<?= e(url('rankings.php')) ?>" class="nav-link <?= $activeNav === 'rankings' ? 'active' : '' ?>">Rankings</a>
+            <a href="<?= e(url('comparar.php')) ?>" class="nav-link <?= $activeNav === 'comparar' ? 'active' : '' ?>">Comparar</a>
             <?php if ($user): ?>
                 <?php if ($user['role'] === 'admin'): ?>
                     <a href="<?= e(url('admin/index.php')) ?>" class="btn btn-primary btn-sm">Painel Admin</a>
@@ -38,7 +38,7 @@ function render_public_header(string $title, string $activeNav = ''): void
                     <button type="submit" class="btn btn-outline btn-sm">Sair</button>
                 </form>
             <?php else: ?>
-                <a href="<?= e(url('login.php')) ?>" class="<?= $activeNav === 'login' ? 'active' : '' ?>">Entrar</a>
+                <a href="<?= e(url('login.php')) ?>" class="nav-link <?= $activeNav === 'login' ? 'active' : '' ?>">Entrar</a>
                 <a href="<?= e(url('registo.php')) ?>" class="btn btn-primary btn-sm">Criar Conta</a>
             <?php endif; ?>
         </nav>

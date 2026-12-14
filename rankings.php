@@ -109,7 +109,7 @@ render_public_header('Rankings', 'rankings');
                             </td>
                             <td><?= e($r['team']) ?></td>
                             <td><?= e($r['nation'] ?? '—') ?></td>
-                            <td><span class="badge badge-pos"><?= e($r['main_position']) ?></span></td>
+                            <td><span class="badge <?= e(pos_badge_class($r['main_position'])) ?>"><?= e($r['main_position']) ?></span></td>
                             <td class="num"><strong><?= e($r['goals']) ?></strong></td>
                             <td class="num"><?= number_format((int)$r['minutes'], 0, ',', ' ') ?></td>
                             <td class="num"><?= e($r['goals_p90']) ?></td>
@@ -144,7 +144,7 @@ render_public_header('Rankings', 'rankings');
                             </td>
                             <td class="num"><?= (int)$r['age'] ?></td>
                             <td><?= e($r['team']) ?></td>
-                            <td><span class="badge badge-pos"><?= e($r['main_position']) ?></span></td>
+                            <td><span class="badge <?= e(pos_badge_class($r['main_position'])) ?>"><?= e($r['main_position']) ?></span></td>
                             <td class="num"><?= number_format((int)$r['minutes'], 0, ',', ' ') ?></td>
                             <td class="num"><?= e($r['goals'] ?? '—') ?></td>
                         </tr>

@@ -10,8 +10,8 @@ Aplicação web em **PHP puro** e **MySQL/MariaDB (PDO)** desenvolvida no âmbit
 
 | Nome | Número de Aluno | Utilizador GitHub |
 | :--- | :--- | :--- |
-| Bernardo Cruz | 250000847 | `@(preencher-github)` |
-| Rodrigo Assunção | 250001471 | `@(preencher-github)` |
+| Bernardo Cruz | 250000847 | `@bernardocmcruz-ctrl` |
+| Rodrigo Assunção | 250001471 | `@RodrigoAssuncaoo` |
 
 ---
 

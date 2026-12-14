@@ -96,6 +96,11 @@ render_public_header('Comparar Jogadores', 'comparar');
                 </thead>
                 <tbody>
                     <tr>
+                        <td>Posição</td>
+                        <td class="num"><span class="badge <?= e(pos_badge_class($a['main_position'])) ?>"><?= e($a['main_position']) ?></span></td>
+                        <td class="num"><span class="badge <?= e(pos_badge_class($b['main_position'])) ?>"><?= e($b['main_position']) ?></span></td>
+                    </tr>
+                    <tr>
                         <td>Equipas</td>
                         <td class="num"><?= e($a['teams']) ?></td>
                         <td class="num"><?= e($b['teams']) ?></td>

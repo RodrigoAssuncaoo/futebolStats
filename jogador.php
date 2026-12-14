@@ -67,7 +67,7 @@ render_public_header($jogador['name'], 'home');
                 <?php if ($jogador['nation']): ?>
                     <span class="badge badge-nation">Nação: <?= e($jogador['nation']) ?></span>
                 <?php endif; ?>
-                <span class="badge badge-pos">
+                <span class="badge <?= e(pos_badge_class($jogador['main_position_code'])) ?>">
                     <?= e($jogador['main_position_code']) ?> — <?= e($jogador['main_position_description']) ?>
                 </span>
                 <?php if ($jogador['secondary_position_code']): ?>
@@ -126,7 +126,7 @@ render_public_header($jogador['name'], 'home');
                     <?php foreach ($participacoes as $p): ?>
                         <tr>
                             <td><strong><?= e($p['team']) ?></strong></td>
-                            <td><?= e($p['competition']) ?> (<?= e($p['competition_country']) ?>)</td>
+                            <td><span class="badge <?= e(league_badge_class($p['competition'])) ?>"><?= e($p['competition']) ?></span> (<?= e($p['competition_country']) ?>)</td>
                             <td class="num"><?= e($p['age']) ?></td>
                             <td class="num"><?= e($p['matches_played']) ?></td>
                             <td class="num"><?= e($p['starts']) ?></td>

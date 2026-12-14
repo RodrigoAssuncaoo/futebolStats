@@ -253,12 +253,12 @@ render_public_header('Base de Dados de Futebol 2022–2023', 'home');
                                 <?php endif; ?>
                             </td>
                             <td>
-                                <span class="badge badge-pos">
+                                <span class="badge <?= e(pos_badge_class($r['main_position'])) ?>">
                                     <?= e($r['main_position']) ?><?= $r['secondary_position'] ? '/' . e($r['secondary_position']) : '' ?>
                                 </span>
                             </td>
                             <td><?= e($r['team']) ?></td>
-                            <td class="muted"><?= e($r['competition']) ?></td>
+                            <td><span class="badge <?= e(league_badge_class($r['competition'])) ?>"><?= e($r['competition']) ?></span></td>
                             <td class="num"><?= e($r['matches_played']) ?></td>
                             <td class="num"><?= number_format((int)$r['minutes'], 0, ',', ' ') ?></td>
                             <td class="num"><strong><?= e($r['goals'] ?? '—') ?></strong></td>

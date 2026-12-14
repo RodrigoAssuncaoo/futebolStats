@@ -220,3 +220,62 @@ function parse_optional_int(mixed $value): ?int
     }
     return is_numeric($str) ? (int)$str : null;
 }
+
+// ---------------------------------------------------------------------
+// Funções visuais (badges e avatares) — usadas só para escolher classes CSS
+// ---------------------------------------------------------------------
+
+/**
+ * Devolve as iniciais (2 letras) do jogador, para mostrar dentro do avatar.
+ */
+function player_initials(string $name): string
+{
+    $parts = preg_split('/\s+/u', trim($name)) ?: [];
+    if (count($parts) >= 2) {
+        return mb_strtoupper(mb_substr($parts[0], 0, 1) . mb_substr($parts[count($parts) - 1], 0, 1));
+    }
+    return mb_strtoupper(mb_substr(trim($name), 0, 2));
+}
+
+/**
+ * Devolve a classe CSS da cor do badge de uma posição (GK, DF, MF, FW).
+ */
+function pos_badge_class(?string $code): string
+{
+    return match (strtoupper((string)$code)) {
+        'GK' => 'badge-pos-gk',
+        'DF' => 'badge-pos-df',
+        'MF' => 'badge-pos-mf',
+        'FW' => 'badge-pos-fw',
+        default => 'badge-pos',
+    };
+}
+
+/**
+ * Devolve a classe CSS do gradiente do avatar, conforme a posição.
+ */
+function pos_avatar_class(?string $code): string
+{
+    return match (strtoupper((string)$code)) {
+        'GK' => 'avatar-gk',
+        'DF' => 'avatar-df',
+        'MF' => 'avatar-mf',
+        'FW' => 'avatar-fw',
+        default => 'avatar-default',
+    };
+}
+
+/**
+ * Devolve a classe CSS da cor do badge de uma liga (competição).
+ */
+function league_badge_class(?string $league): string
+{
+    return match ($league) {
+        'Premier League' => 'badge-league-pl',
+        'La Liga'        => 'badge-league-ll',
+        'Serie A'        => 'badge-league-sa',
+        'Bundesliga'     => 'badge-league-bl',
+        'Ligue 1'        => 'badge-league-l1',
+        default          => 'badge-league',
+    };
+}
