@@ -5,6 +5,9 @@
 --  Conteúdo = sql/01_create_database.sql seguido de sql/02_insert_data.sql
 --  (os dois scripts separados continuam disponíveis na pasta sql/).
 -- =====================================================================
+--  Antes de importar, criar/selecionar a base de dados no phpMyAdmin
+--  (local: football_db; Hostinger: a BD do grupo).
+-- =====================================================================
 
 -- =====================================================================
 --  Football Player Stats 2022-2023 — Scouting App
@@ -16,9 +19,9 @@
 -- Em local (XAMPP): criar e selecionar a base de dados.
 -- No Hostinger a base de dados é criada no hPanel; nesse caso comentar
 -- as duas linhas seguintes e selecionar a BD no phpMyAdmin.
-CREATE DATABASE IF NOT EXISTS football_db
-    CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE football_db;
+-- CREATE DATABASE IF NOT EXISTS football_db
+--     CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+-- USE football_db;
 
 -- ---------------------------------------------------------------------
 -- Limpeza (permite voltar a correr o script do início)
@@ -379,7 +382,7 @@ DELIMITER ;
 --  A coluna participation.nineties é preenchida pelo trigger trg_participation_bi.
 -- =====================================================================
 SET NAMES utf8mb4;
-USE football_db;   -- no Hostinger: comentar e selecionar a BD no phpMyAdmin
+-- USE football_db;   -- no Hostinger: comentar e selecionar a BD no phpMyAdmin
 
 START TRANSACTION;
 
