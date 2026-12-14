@@ -1,0 +1,13 @@
+# Credenciais e configuração local (NUNCA enviar para o GitHub)
+config.php
+
+# Logs locais de desenvolvimento
+storage/*.log
+
+# Ficheiros de sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+vendor/
+__MACOSX/
