@@ -7,11 +7,11 @@
 declare(strict_types=1);
 
 // ---------- Database (MySQL / MariaDB) ----------
-define('DB_HOST', '127.0.0.1');
+define('DB_HOST', 'localhost');
 define('DB_PORT', 3306);
-define('DB_NAME', 'futebol');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_NAME', 'u506280443_berrodbd');
+define('DB_USER', 'u506280443_berrod');
+define('DB_PASS', '@l6Ssd84');
 
 // ---------- Application ----------
 define('APP_URL', 'http://localhost:8000');
